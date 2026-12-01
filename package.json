@@ -138,7 +138,7 @@
     "franc": "^6.2.0",
     "fs-extra": "^11.3.4",
     "fuzzy-search": "^3.2.1",
-    "glob": "^11.1.0",
+    "glob": "^14.0.6",
     "hot-shots": "^12.1.0",
     "http-errors": "2.0.1",
     "https-proxy-agent": "^7.0.6",
